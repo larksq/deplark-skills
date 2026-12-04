@@ -6,6 +6,16 @@
 
 [skills.sh 收录页](https://www.skills.sh/larksq/deplark-skills/deplark) · [agentskill.sh 收录页](https://agentskill.sh/@larksq/deplark) · [ClawHub 收录页](https://clawhub.ai/larksq/skills/deplark) · [下载 v1.0.3](https://github.com/larksq/deplark-skills/releases/tag/v1.0.3)
 
+## Codex 生成的网站怎么发布？
+
+如果已经用 Codex 或 Claude Code 做好了网页，可以用 Deplark / 速栈把本地文件夹发布成中国大陆访客可打开的公网 HTTPS 链接。
+
+1. 解压示例并打开 `index.html` 预览。页面应显示「想法，现在有了地址。」和速栈标志。 [下载官方静态示例 ZIP](https://deplark.com/examples/static.zip)
+2. 按下方步骤安装部署 Skill 并连接账号。在 Codex 或 Claude Code 中打开解压后的目录，请它用速栈发布静态网站。核对目录和目标项目后确认。
+3. 部署就绪后，用目标访客的宽带或手机流量打开返回的 HTTPS 链接，确认页面、样式和图片均能加载。 [官网部署和访问验收步骤](https://deplark.com/skills/deployment#first-site)
+
+发布自己的 React 或 Vue 项目时，先选好构建后包含 `index.html` 的目录。网站需要运行服务端代码时，检查 Node.js 24 的启动入口、健康检查和实际 API 响应。 [Node.js 部署示例](https://deplark.com/docs/deploy-node)
+
 ## 通过 skills.sh 安装
 
 需要 Node.js 24 或更新版本、Deplark 账号，以及 Codex 或 Claude Code。浏览器连接账号和持久凭据保存目前需要 macOS；其他系统使用已有账号 Key 通过 `DEPLARK_API_KEY` 注入。不要把 Key 放进聊天、源码或命令参数。
