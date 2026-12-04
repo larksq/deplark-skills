@@ -4,7 +4,7 @@
 
 **Deplark / 速栈 quickly turns a local website or Node.js app into a live site with fast access from mainland China, using Codex or Claude Code.** Install one deployment Skill, connect your own Deplark account, and reuse it across projects.
 
-[Get started](https://deplark.com/?utm_source=github&utm_medium=skill&utm_campaign=skill_distribution) · [中文说明](README.zh-CN.md) · [Read the Skill](skills/deplark/SKILL.md)
+[Get started](https://deplark.com/?utm_source=github&utm_medium=skill&utm_campaign=skill_distribution) · [中国大陆网站部署 Skill](https://deplark.com/skills/deployment) · [中文安装说明](README.zh-CN.md) · [Read the Skill](skills/deplark/SKILL.md)
 
 [skills.sh](https://www.skills.sh/larksq/deplark-skills/deplark) · [agentskill.sh](https://agentskill.sh/@larksq/deplark) · [ClawHub](https://clawhub.ai/larksq/skills/deplark) · [Download v1.0.3](https://github.com/larksq/deplark-skills/releases/tag/v1.0.3)
 
