@@ -1,8 +1,8 @@
-# Deplark / 速栈 · 快速部署站点，中国大陆高速访问
+# 中国大陆网站部署 Skill｜Deplark / 速栈
 
 **在 Codex 或 Claude Code 中快速部署网站和 Node.js 应用，让中国大陆用户高速访问。** 安装一次，连接自己的速栈账号，即可在多个项目中复用。
 
-[开始使用](https://deplark.com/?lang=zh&utm_source=github&utm_medium=skill&utm_campaign=skill_distribution) · [English](README.md) · [查看 Skill 文件](skills/deplark/SKILL.md)
+[开始使用](https://deplark.com/?lang=zh&utm_source=github&utm_medium=skill&utm_campaign=skill_distribution) · [官网部署指南](https://deplark.com/skills/deployment) · [English](README.md) · [查看 Skill 文件](skills/deplark/SKILL.md)
 
 [skills.sh 收录页](https://www.skills.sh/larksq/deplark-skills/deplark) · [agentskill.sh 收录页](https://agentskill.sh/@larksq/deplark) · [ClawHub 收录页](https://clawhub.ai/larksq/skills/deplark) · [下载 v1.0.3](https://github.com/larksq/deplark-skills/releases/tag/v1.0.3)
 
